@@ -216,7 +216,7 @@
     "neostandard": "0.13.0",
     "nodemon": "2.0.22",
     "nyc": "18.0.0",
-    "postcss-html": "2.0.0",
+    "postcss-html": "2.0.1",
     "postcss-scss": "4.0.9",
     "start-server-and-test": "2.0.10",
     "style-loader": "3.3.2",
